@@ -1,0 +1,3 @@
+sample,All_Tumor_Count,Mean_Tumor_Area,Tumor_Bed_Angle_Mean_Std,Morph_Curvature_mean_T,Morph_Perimeter_min_T,Texture_Entropy_max_T,Graph_T-T_minEdgeLength_mean,Graph_S-S_Eccentricity_normed_max,Graph_S-S_Eccentricity_normed_mean
+DEMO_HIGH_001,12000,180,30,0.42,15,6.5,14,0.85,0.55
+DEMO_LOW_002,3000,320,55,0.20,22,4.0,6,0.40,0.20

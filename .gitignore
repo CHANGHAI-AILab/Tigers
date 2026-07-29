@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model weights (downloaded separately; see README / F2_TumorSegment/README.md)
+*.pth
+*.pt
+*.tar
+
+# Pipeline outputs / intermediates
+masks/
+output/
+feature/
+wsi/
+xml/
+fun_fig/
+slide_features.csv
+tigers_scores.csv
+examples/*.out.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
