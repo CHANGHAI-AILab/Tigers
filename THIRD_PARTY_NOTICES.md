@@ -48,7 +48,8 @@ license file is retained alongside the code.
 - **Upstream URL:** https://github.com/bubbliiiing/deeplabv3-plus-pytorch
 - **Upstream commit:** `90dee2706938fa3a76e9bb8f5fcfbaf90517e08a` (HEAD as of 2026-07-29; the exact vendored revision was not recorded at cloning time)
 - **Reuse:** modified — training/inference scripts adapted for PDAC tumor and
-  stroma models; project-specific mask-batching utilities added.
+  stroma models. Project-specific training data-preparation scripts are not
+  included in this public inference release.
 - **License:** MIT (bubbliiiing/deeplabv3-plus-pytorch). A copy of the upstream
   license should accompany this directory; see `deeplabv3-plus-pytorch-main/` and
   the upstream repository.
